@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="voz"
+        android:enabled="true"
+        android:shortcutShortLabel="@string/atalho_voz"
+        android:shortcutLongLabel="@string/atalho_voz_longo">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="bsp://comando?voz=1"
+            android:targetClass="br.bsp.tarefas.ComandoActivity"
+            android:targetPackage="br.bsp.tarefas" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="texto"
+        android:enabled="true"
+        android:shortcutShortLabel="@string/atalho_texto"
+        android:shortcutLongLabel="@string/atalho_texto_longo">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="bsp://comando"
+            android:targetClass="br.bsp.tarefas.ComandoActivity"
+            android:targetPackage="br.bsp.tarefas" />
+    </shortcut>
+</shortcuts>
