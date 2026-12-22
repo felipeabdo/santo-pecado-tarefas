@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_hoje_desc">Lista do dia: toque no círculo para marcar como feito</string>
+    <string name="widget_progresso_desc">Progresso do dia e a próxima tarefa</string>
+    <string name="widget_mes_desc">Calendário do mês com marcação nos dias com itens</string>
+    <string name="widget_semana_desc">Gráfico dos últimos 7 dias</string>
+    <string name="atalho_voz">Falar comando</string>
+    <string name="atalho_voz_longo">Falar um comando para o app</string>
+    <string name="atalho_texto">Digitar comando</string>
+    <string name="atalho_texto_longo">Digitar um comando para o app</string>
+</resources>
